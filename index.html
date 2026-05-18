@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Муравьев Дмитрий — Junior разработчик и AI-специалист. Создаю сайты, боты, автоматизации." />
+  <title>Муравьев Дмитрий — Dev & AI</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Cursor glow (desktop) -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ======= LOADER ======= -->
+  <div class="loader" id="loader">
+    <div class="loader__ring"></div>
+    <span class="loader__text">DM</span>
+  </div>
+
+  <!-- ======= NAV ======= -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__logo">DM<span>.</span></a>
+      <button class="nav__burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#cases">Кейсы</a></li>
+        <li><a href="#reviews">Отзывы</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#calc">Калькулятор</a></li>
+        <li><a href="#contact" class="nav__cta">Связаться</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ======= HERO ======= -->
+  <section class="hero" id="hero">
+    <canvas class="hero__canvas" id="canvas"></canvas>
+    <div class="aurora">
+      <div class="aurora__blob aurora__blob--1"></div>
+      <div class="aurora__blob aurora__blob--2"></div>
+      <div class="aurora__blob aurora__blob--3"></div>
+    </div>
+    <div class="container hero__grid">
+      <div class="hero__left">
+        <div class="hero__status reveal-hero">
+          <span class="hero__dot"></span>Открыт к работе
+        </div>
+        <div class="hero__badge reveal-hero">✦ Junior Dev &amp; AI Specialist</div>
+        <h1 class="hero__name reveal-hero">
+          Муравьев<br />Дмитрий <span>Сергеевич</span>
+        </h1>
+        <p class="hero__subtitle reveal-hero">
+          <span id="typing"></span><span class="cursor">|</span>
+        </p>
+        <div class="hero__btns reveal-hero">
+          <a href="#contact" class="btn btn--primary">Связаться</a>
+          <a href="#order" class="btn btn--outline">Оставить заявку</a>
+        </div>
+        <div class="hero__scroll reveal-hero">
+          <div class="hero__scroll-line"></div>
+          <span>скролл</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= ABOUT ======= -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__tag reveal">Обо мне</div>
+      <h2 class="section__title reveal">Кто я такой?</h2>
+      <div class="about__grid">
+
+        <div class="about__content">
+          <div class="about__text reveal">
+            <p>Я — начинающий разработчик и AI-специалист, который помогает людям и бизнесу запускать цифровые продукты: <strong>сайты, боты, автоматизации</strong>. Использую современные технологии и нейросети, чтобы создавать быстрые и удобные решения.</p>
+            <div class="about__quote">
+              <div class="about__quote-bar"></div>
+              <p>Я не просто делаю проекты — я помогаю превратить <strong>идею в рабочий инструмент</strong>, который приносит результат.</p>
+            </div>
+          </div>
+
+          <div class="about__stats reveal">
+            <div class="stat">
+              <span class="stat__num" data-count="10">0</span><span class="stat__plus">+</span>
+              <span class="stat__label">Проектов</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="3">0</span><span class="stat__plus">+</span>
+              <span class="stat__label">Года в IT</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">∞</span>
+              <span class="stat__label">Идей</span>
+            </div>
+          </div>
+
+          <div class="skill-bars reveal">
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>HTML / CSS</span><span>90%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-w="90" style="background: linear-gradient(90deg,#7c3aed,#3b82f6)"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>JavaScript</span><span>75%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-w="75" style="background: linear-gradient(90deg,#3b82f6,#22d3ee)"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>Python</span><span>70%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-w="70" style="background: linear-gradient(90deg,#14b8a6,#22d3ee)"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>AI / Нейросети</span><span>85%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-w="85" style="background: linear-gradient(90deg,#a855f7,#7c3aed)"></div></div>
+            </div>
+          </div>
+
+          <div class="about__skills reveal">
+            <span class="skill-tag">HTML / CSS</span>
+            <span class="skill-tag skill-tag--teal">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag skill-tag--teal">Telegram API</span>
+            <span class="skill-tag">ChatGPT API</span>
+            <span class="skill-tag skill-tag--teal">Claude API</span>
+            <span class="skill-tag">n8n</span>
+            <span class="skill-tag">Figma</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SERVICES ======= -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section__tag reveal">Услуги</div>
+      <h2 class="section__title reveal">Что я делаю</h2>
+      <div class="services__grid">
+
+        <div class="service-card tilt-card reveal">
+          <div class="service-card__icon">🌐</div>
+          <h3>Разработка сайтов</h3>
+          <p>Лендинги, интернет-магазины, веб-приложения под ключ</p>
+          <ul class="service-card__list">
+            <li>Адаптивный дизайн</li>
+            <li>Быстрая загрузка</li>
+            <li>SEO-оптимизация</li>
+          </ul>
+          <div class="service-card__footer">
+            <span class="service-card__price">от 3 500 ₽</span>
+            <span class="service-card__time">от 3 дней</span>
+          </div>
+        </div>
+
+        <div class="service-card service-card--featured tilt-card reveal">
+          <div class="service-card__badge">🔥 Популярно</div>
+          <div class="service-card__icon">⚡🤖</div>
+          <h3>Автоматизация & AI</h3>
+          <p>Telegram-боты, автоматизация процессов и интеграция AI в ваш бизнес</p>
+          <ul class="service-card__list">
+            <li>Telegram-боты</li>
+            <li>GPT / Claude API</li>
+            <li>n8n / Make интеграции</li>
+            <li>Автоматические процессы</li>
+          </ul>
+          <div class="service-card__footer">
+            <span class="service-card__price">от 2 000 ₽</span>
+            <span class="service-card__time">от 2 дней</span>
+          </div>
+        </div>
+
+        <div class="service-card service-card--alpha tilt-card reveal">
+          <div class="service-card__icon">💳</div>
+          <h3>Альфа-Банк</h3>
+          <p>Помогу оформить карту с выгодными условиями</p>
+          <ul class="service-card__list">
+            <li>Оформление карты</li>
+            <li>Консультации</li>
+            <li>Поддержка</li>
+          </ul>
+          <div class="service-card__footer">
+            <a href="#card-order" class="btn btn--sm btn--alpha-sm">Оформить</a>
+          </div>
+        </div>
+
+        <div class="service-card service-card--wedding tilt-card reveal">
+          <div class="service-card__badge service-card__badge--wedding">💍 Новинка</div>
+          <div class="service-card__icon">💒</div>
+          <h3>Свадебный сайт</h3>
+          <p>Красивый сайт-приглашение для вашего особого дня</p>
+          <ul class="service-card__list">
+            <li>Анкета для гостей</li>
+            <li>Таймер до свадьбы</li>
+            <li>Программа дня</li>
+            <li>3 стиля шаблонов</li>
+          </ul>
+          <div class="service-card__footer">
+            <span class="service-card__price">от 4 000 ₽</span>
+            <a href="wedding.html" target="_blank" class="btn btn--sm btn--wedding">Шаблоны</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CASES ======= -->
+  <section class="section cases" id="cases">
+    <div class="container">
+      <div class="section__tag reveal">Кейсы</div>
+      <h2 class="section__title reveal">Примеры работ</h2>
+      <div class="cases__grid">
+
+        <div class="case-card tilt-card reveal">
+          <div class="case-card__img case-card__img--1">
+            <div class="case-card__overlay"><span>Посмотреть →</span></div>
+          </div>
+          <div class="case-card__body">
+            <div class="case-card__tags">
+              <span>HTML/CSS</span><span>JavaScript</span>
+            </div>
+            <h3>Лендинг для фитнес-студии</h3>
+            <p>Одностраничный сайт с формой записи, расписанием и блоком цен. Конверсия выросла на 34%.</p>
+            <div class="case-card__meta">
+              <span>⏱ 5 дней</span>
+              <span>💰 5 000 ₽</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card tilt-card reveal">
+          <div class="case-card__img case-card__img--2">
+            <div class="case-card__overlay"><span>Посмотреть →</span></div>
+          </div>
+          <div class="case-card__body">
+            <div class="case-card__tags">
+              <span>Python</span><span>Telegram API</span>
+            </div>
+            <h3>Telegram-бот для кафе</h3>
+            <p>Бот для приёма заказов и бронирования столиков. Автоматические уведомления для персонала.</p>
+            <div class="case-card__meta">
+              <span>⏱ 3 дня</span>
+              <span>💰 3 000 ₽</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card tilt-card reveal">
+          <div class="case-card__img case-card__img--3">
+            <div class="case-card__overlay"><span>Посмотреть →</span></div>
+          </div>
+          <div class="case-card__body">
+            <div class="case-card__tags">
+              <span>AI</span><span>ChatGPT API</span>
+            </div>
+            <h3>AI-генератор постов</h3>
+            <p>Инструмент для автогенерации контента в соцсети. Экономит 5+ часов в неделю для бизнеса.</p>
+            <div class="case-card__meta">
+              <span>⏱ 7 дней</span>
+              <span>💰 8 000 ₽</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= REVIEWS ======= -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section__tag reveal">Отзывы</div>
+      <h2 class="section__title reveal">Что говорят клиенты</h2>
+      <div class="reviews__grid">
+
+        <div class="review-card tilt-card reveal">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Дмитрий сделал сайт для барбершопа быстро и качественно. Учёл все пожелания, уложился в срок. Теперь клиенты говорят, что нашли нас именно через сайт. Рекомендую!"</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">АК</div>
+            <div class="review-card__info">
+              <strong>Артём Кузнецов</strong>
+              <span>Владелец барбершопа</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card tilt-card reveal">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Заказала Telegram-бота для интернет-магазина. Уведомления работают автоматически, покупатели довольны. Дмитрий объяснил всё понятно, даже для чайника!"</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar av--teal">МС</div>
+            <div class="review-card__info">
+              <strong>Мария Соколова</strong>
+              <span>Владелица интернет-магазина</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card tilt-card reveal">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Попросил AI-инструмент для описаний товаров. Результат превзошёл ожидания — экономлю кучу времени каждую неделю. Профессионально и без лишних слов."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar av--cyan">ИП</div>
+            <div class="review-card__info">
+              <strong>Иван Петровский</strong>
+              <span>Предприниматель</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section__tag reveal">FAQ</div>
+      <h2 class="section__title reveal">Ответы <span>до того,</span><br>как вы их задали</h2>
+      <div class="faq__list">
+
+        <div class="faq__item reveal">
+          <button class="faq__q" aria-expanded="false">
+            <span>Сколько стоит разработка?</span>
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__a"><p>Зависит от сложности. Лендинг — от <strong>3 500 ₽</strong>, Telegram-бот — от <strong>2 000 ₽</strong>, AI-решение — от <strong>5 000 ₽</strong>, свадебный сайт — от <strong>4 000 ₽</strong>. Точную цену рассчитайте в калькуляторе ниже — займёт 1 минуту.</p></div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__q" aria-expanded="false">
+            <span>Как быстро выполняются проекты?</span>
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__a"><p>Лендинг — от <strong>3 дней</strong>, бот — от <strong>2 дней</strong>, AI-решение — от <strong>5 дней</strong>, свадебный сайт — от <strong>4 дней</strong>. Срочная разработка возможна с доплатой 30–50% за приоритет.</p></div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__q" aria-expanded="false">
+            <span>Вы работаете удалённо?</span>
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__a"><p>Да — работаю с клиентами по всей России и СНГ. Общение в Telegram или WhatsApp, всё обсуждаем онлайн, результат получаете в браузере.</p></div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__q" aria-expanded="false">
+            <span>Как происходит оплата?</span>
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__a"><p><strong>50% предоплата</strong> перед стартом работы, <strong>50%</strong> — после сдачи и вашего одобрения. Оплата переводом на карту или по номеру телефона.</p></div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__q" aria-expanded="false">
+            <span>Есть ли гарантия на работу?</span>
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__a"><p>Да. В течение <strong>30 дней</strong> после сдачи проекта исправляю все ошибки и баги бесплатно.</p></div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__q" aria-expanded="false">
+            <span>Что такое AI-решения и зачем они нужны?</span>
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__a"><p>Это автоматизация с использованием ChatGPT, Claude и других нейросетей: <strong>умные чат-боты</strong>, генерация контента, автоответы клиентам, анализ данных. Экономят часы ручного труда каждую неделю.</p></div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__q" aria-expanded="false">
+            <span>Что входит в свадебный сайт?</span>
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__a"><p>Имена и дата, таймер обратного отсчёта, место проведения, программа дня, <strong>анкета для гостей</strong>, дресс-код, карта проезда. Выберите один из 3 готовых шаблонов или закажите индивидуальный дизайн.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CALCULATOR ======= -->
+  <section class="section calc" id="calc">
+    <div class="container">
+      <div class="section__tag section__tag--teal reveal">Калькулятор</div>
+      <h2 class="section__title reveal">Посчитайте стоимость<br><span>за 1 минуту</span></h2>
+      <p class="section__subtitle reveal">Выберите услугу и нужные опции — цена обновляется мгновенно.</p>
+      <div class="calc__wrap reveal">
+
+        <div class="calc__left">
+          <p class="calc__step-label">1. Выберите услугу</p>
+          <div class="calc__services" id="calcServices">
+            <label class="calc__svc">
+              <input type="radio" name="svc" value="landing" checked>
+              <span class="calc__svc-card"><span class="calc__svc-icon">🌐</span><span class="calc__svc-name">Лендинг</span><span class="calc__svc-base">от 3 500 ₽</span></span>
+            </label>
+            <label class="calc__svc">
+              <input type="radio" name="svc" value="autoai">
+              <span class="calc__svc-card"><span class="calc__svc-icon">⚡🤖</span><span class="calc__svc-name">Авто & AI</span><span class="calc__svc-base">от 2 000 ₽</span></span>
+            </label>
+            <label class="calc__svc">
+              <input type="radio" name="svc" value="wedding">
+              <span class="calc__svc-card"><span class="calc__svc-icon">💒</span><span class="calc__svc-name">Свадебный сайт</span><span class="calc__svc-base">от 4 000 ₽</span></span>
+            </label>
+          </div>
+
+          <p class="calc__step-label">2. Дополнительные опции</p>
+          <div class="calc__options" id="calcOptions"></div>
+        </div>
+
+        <div class="calc__right">
+          <div class="calc__summary">
+            <div class="calc__summary-title">Итого</div>
+            <div class="calc__price" id="calcPrice">3 500 ₽</div>
+            <div class="calc__breakdown" id="calcBreakdown"></div>
+            <div class="calc__note">Финальная цена уточняется после обсуждения задачи</div>
+            <a href="#order" class="btn btn--primary btn--full calc__cta">Оставить заявку</a>
+            <a href="https://t.me/zdowks" target="_blank" class="btn btn--outline btn--full">Спросить в Telegram</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= ORDER FORM ======= -->
+  <section class="section order" id="order">
+    <div class="container">
+      <div class="section__tag reveal">Заявка</div>
+      <h2 class="section__title reveal">Оставить заявку</h2>
+      <div class="order__grid">
+
+        <div class="order__info reveal">
+          <h3>Готов взяться за ваш проект</h3>
+          <p>Расскажите о задаче — свяжусь в течение 1 часа и предложу решение.</p>
+          <div class="order__features">
+            <div class="order__feature"><span>⚡</span><span>Ответ в течение 1 часа</span></div>
+            <div class="order__feature"><span>💎</span><span>Бесплатная консультация</span></div>
+            <div class="order__feature"><span>🔒</span><span>Гарантия результата</span></div>
+          </div>
+        </div>
+
+        <form class="form reveal" id="serviceForm" novalidate>
+          <div class="form__group">
+            <label for="s-name">ФИО <span class="req">*</span></label>
+            <input id="s-name" type="text" name="name" placeholder="Иванов Иван Иванович" required />
+          </div>
+          <div class="form__group">
+            <label for="s-contact">Telegram или Email <span class="req">*</span></label>
+            <input id="s-contact" type="text" name="contact" placeholder="@username или mail@example.com" required />
+          </div>
+          <div class="form__group">
+            <label for="s-service">Тип услуги <span class="req">*</span></label>
+            <select id="s-service" name="service" required>
+              <option value="" disabled selected>Выберите услугу</option>
+              <option value="website">Разработка сайта</option>
+              <option value="automation">Автоматизация / Бот</option>
+              <option value="ai">AI Решение</option>
+              <option value="other">Другое</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="s-desc">Описание проекта</label>
+            <textarea id="s-desc" name="description" placeholder="Опишите вашу задачу или идею..." rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">
+            <span>Отправить заявку</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+          </button>
+          <div class="form__status" id="serviceStatus"></div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CARD ORDER FORM ======= -->
+  <section class="section card-order" id="card-order">
+    <div class="container">
+      <div class="section__tag section__tag--red reveal">Альфа-Банк</div>
+      <div class="alfa-logo-wrap reveal">
+        <img src="Альфа банк.png" alt="Альфа-Банк" class="alfa-logo" />
+      </div>
+      <h2 class="section__title reveal">Оформить карту</h2>
+      <p class="section__subtitle reveal">Помогу оформить карту Альфа-Банка с выгодными условиями. Приеду сам или организую доставку.</p>
+      <form class="form form--card reveal" id="cardForm" novalidate>
+        <div class="form__row">
+          <div class="form__group">
+            <label for="c-name">ФИО <span class="req">*</span></label>
+            <input id="c-name" type="text" name="name" placeholder="Иванов Иван Иванович" required />
+          </div>
+          <div class="form__group">
+            <label for="c-phone">Телефон <span class="req">*</span></label>
+            <input id="c-phone" type="tel" name="phone" placeholder="+7 (999) 000-00-00" required />
+          </div>
+        </div>
+        <div class="form__row">
+          <div class="form__group">
+            <label for="c-city">Город <span class="req">*</span></label>
+            <input id="c-city" type="text" name="city" placeholder="Москва" required />
+          </div>
+          <div class="form__group">
+            <label for="c-time">Удобное время</label>
+            <input id="c-time" type="text" name="time" placeholder="Утром / после 18:00..." />
+          </div>
+        </div>
+        <div class="form__group">
+          <label for="c-addr">Адрес</label>
+          <input id="c-addr" type="text" name="address" placeholder="Улица, дом, квартира" />
+        </div>
+        <div class="form__group">
+          <label for="c-comment">Комментарий</label>
+          <textarea id="c-comment" name="comment" placeholder="Дополнительная информация..." rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn btn--alpha-full btn--full">
+          <span>Оформить карту</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+        </button>
+        <div class="form__status" id="cardStatus"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ======= CONTACTS ======= -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__tag reveal">Контакты</div>
+      <h2 class="section__title reveal">Свяжитесь со мной</h2>
+      <div class="contact__grid">
+
+        <a href="https://t.me/zdowks" target="_blank" rel="noopener" class="contact-card reveal">
+          <div class="contact-card__icon contact-card__icon--tg">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.48 14.617l-2.95-.924c-.64-.204-.654-.64.136-.954l11.535-4.448c.537-.194 1.006.131.361.957z"/></svg>
+          </div>
+          <div class="contact-card__text">
+            <strong>Telegram</strong>
+            <span>@zdowks</span>
+          </div>
+          <svg class="contact-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+
+        <a href="mailto:dmitriy.s.muravyev@gmail.com" class="contact-card reveal">
+          <div class="contact-card__icon contact-card__icon--email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="contact-card__text">
+            <strong>Email</strong>
+            <span>dmitriy.s.muravyev@gmail.com</span>
+          </div>
+          <svg class="contact-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+
+        <a href="https://wa.me/message/HFI4EAOWRNYBM1" target="_blank" rel="noopener" class="contact-card reveal">
+          <div class="contact-card__icon contact-card__icon--wa">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          </div>
+          <div class="contact-card__text">
+            <strong>WhatsApp</strong>
+            <span>Написать в WhatsApp</span>
+          </div>
+          <svg class="contact-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__logo">DM<span>.</span></div>
+      <p class="footer__copy">© 2025 Муравьев Дмитрий. Все права защищены.</p>
+      <a href="#hero" class="footer__top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- ======= FLOATING TG BUTTON ======= -->
+  <a class="float-tg" href="https://t.me/zdowks" target="_blank" rel="noopener" aria-label="Написать в Telegram">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.48 14.617l-2.95-.924c-.64-.204-.654-.64.136-.954l11.535-4.448c.537-.194 1.006.131.361.957z"/></svg>
+    <span>Написать</span>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

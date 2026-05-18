@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Свадебные сайты — шаблоны</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0c12;color:#e2e8f0;font-family:'Manrope',sans-serif;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 32px;display:flex;align-items:center;justify-content:space-between;background:rgba(10,12,18,.85);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.07)}
+.nav__logo{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;letter-spacing:.15em;color:#e8d5b5}
+.nav__back{display:flex;align-items:center;gap:8px;font-size:.85rem;color:rgba(232,213,181,.7);transition:color .3s}
+.nav__back:hover{color:#e8d5b5}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:100px 24px 60px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(180,140,90,.1) 0%,transparent 70%)}
+.hero__ring{position:absolute;width:600px;height:600px;border-radius:50%;border:1px solid rgba(232,213,181,.08);top:50%;left:50%;transform:translate(-50%,-50%)}
+.hero__ring:nth-child(2){width:900px;height:900px;border-color:rgba(232,213,181,.04)}
+.hero__eyebrow{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(232,213,181,.6);margin-bottom:24px}
+.hero__title{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,8vw,6rem);font-weight:300;line-height:1.1;color:#e8d5b5;margin-bottom:20px}
+.hero__title em{font-style:italic;display:block}
+.hero__sub{font-size:1.05rem;color:rgba(226,232,240,.55);max-width:500px;margin:0 auto 48px;line-height:1.7}
+.hero__scroll{display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(232,213,181,.4);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;position:absolute;bottom:40px;left:50%;transform:translateX(-50%)}
+.hero__scroll-line{width:1px;height:50px;background:linear-gradient(to bottom,rgba(232,213,181,.4),transparent)}
+
+/* SECTION */
+.section{padding:100px 24px;max-width:1200px;margin:0 auto}
+.section__eyebrow{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(232,213,181,.5);margin-bottom:12px}
+.section__title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,5vw,3.5rem);font-weight:300;color:#e8d5b5;margin-bottom:16px;line-height:1.2}
+.section__sub{color:rgba(226,232,240,.5);font-size:1rem;max-width:500px;line-height:1.7;margin-bottom:64px}
+
+/* TEMPLATES GRID */
+.templates{display:grid;grid-template-columns:1fr;gap:32px}
+@media(min-width:768px){.templates{grid-template-columns:repeat(3,1fr)}}
+
+.template-card{border-radius:20px;overflow:hidden;position:relative;cursor:pointer;transition:transform .4s ease,box-shadow .4s ease;group:hover}
+.template-card:hover{transform:translateY(-8px)}
+
+.template-card__preview{height:420px;position:relative;overflow:hidden}
+.template-card__preview-inner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px;text-align:center;transition:transform .5s ease}
+.template-card:hover .template-card__preview-inner{transform:scale(1.04)}
+
+/* Template 1 - Classic */
+.t1 .template-card__preview{background:linear-gradient(160deg,#faf5ec 0%,#f0e6d3 40%,#e8d5b5 100%)}
+.t1 .preview__names{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:600;color:#3d2b1f;letter-spacing:.05em;margin-bottom:8px}
+.t1 .preview__date{font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:#8b6e52;margin-bottom:24px}
+.t1 .preview__divider{width:80px;height:1px;background:linear-gradient(90deg,transparent,#c9a96e,transparent);margin:0 auto 24px}
+.t1 .preview__venue{font-size:.85rem;color:#8b6e52;letter-spacing:.1em}
+.t1 .preview__deco{position:absolute;font-size:6rem;opacity:.08;color:#c9a96e}
+.t1 .preview__deco--tl{top:-10px;left:-10px}
+.t1 .preview__deco--br{bottom:-10px;right:-10px}
+
+/* Template 2 - Dark */
+.t2 .template-card__preview{background:linear-gradient(160deg,#0a0e1a 0%,#111827 50%,#0f172a 100%)}
+.t2 .preview__names{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:#d4a853;letter-spacing:.12em;margin-bottom:8px}
+.t2 .preview__date{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(212,168,83,.6);margin-bottom:24px}
+.t2 .preview__divider{width:60px;height:1px;background:linear-gradient(90deg,transparent,#d4a853,transparent);margin:0 auto 24px}
+.t2 .preview__venue{font-size:.82rem;color:rgba(255,255,255,.4);letter-spacing:.15em}
+.t2 .stars{position:absolute;inset:0;overflow:hidden}
+.t2 .star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:twinkle var(--d,3s) ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.3}50%{opacity:1}}
+
+/* Template 3 - Botanical */
+.t3 .template-card__preview{background:linear-gradient(160deg,#f5f1ea 0%,#eae3d4 40%,#ddd4bf 100%)}
+.t3 .preview__names{font-family:'Cormorant Garamond',serif;font-size:2rem;font-style:italic;font-weight:400;color:#4a3728;letter-spacing:.03em;margin-bottom:8px}
+.t3 .preview__date{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#7d6950;margin-bottom:20px}
+.t3 .preview__divider{font-size:1.5rem;color:#7d9b76;margin-bottom:20px;line-height:1}
+.t3 .preview__venue{font-size:.82rem;color:#7d6950;letter-spacing:.08em}
+.t3 .leaf{position:absolute;font-size:4rem;opacity:.15;color:#5a7a50;filter:blur(1px)}
+.t3 .leaf--tl{top:-5px;left:-5px;transform:rotate(-30deg)}
+.t3 .leaf--br{bottom:-5px;right:-5px;transform:rotate(150deg)}
+.t3 .leaf--tr{top:10px;right:0;transform:rotate(40deg);font-size:3rem}
+
+.template-card__info{padding:24px;background:#111520;border:1px solid rgba(255,255,255,.07);border-top:none;border-radius:0 0 20px 20px}
+.template-card__tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border-radius:4px;margin-bottom:12px}
+.t1 .template-card__tag{background:rgba(201,169,110,.15);color:#c9a96e}
+.t2 .template-card__tag{background:rgba(212,168,83,.15);color:#d4a853}
+.t3 .template-card__tag{background:rgba(125,155,118,.15);color:#7d9b76}
+.template-card__name{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:#e2d9cc;margin-bottom:6px}
+.template-card__desc{font-size:.82rem;color:rgba(226,232,240,.4);line-height:1.6;margin-bottom:18px}
+.template-card__cta{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600;letter-spacing:.05em;padding:10px 20px;border-radius:8px;transition:all .3s;border:none;cursor:pointer}
+.t1 .template-card__cta{background:linear-gradient(135deg,#c9a96e,#a0824e);color:#fff}
+.t2 .template-card__cta{background:linear-gradient(135deg,#d4a853,#b5882a);color:#0a0e1a}
+.t3 .template-card__cta{background:linear-gradient(135deg,#7d9b76,#5a7a50);color:#fff}
+.template-card__cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+
+/* INCLUDES */
+.includes{background:#0d1018;border-radius:20px;padding:48px;margin-top:80px;border:1px solid rgba(255,255,255,.06)}
+.includes__title{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:#e8d5b5;margin-bottom:32px}
+.includes__grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+@media(min-width:640px){.includes__grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.includes__grid{grid-template-columns:repeat(4,1fr)}}
+.include-item{display:flex;align-items:flex-start;gap:12px;padding:16px}
+.include-item__icon{font-size:1.4rem;flex-shrink:0}
+.include-item__text strong{display:block;font-size:.88rem;font-weight:600;color:#e2d9cc;margin-bottom:3px}
+.include-item__text span{font-size:.78rem;color:rgba(226,232,240,.4);line-height:1.5}
+
+/* CTA */
+.cta-section{text-align:center;padding:80px 24px}
+.cta-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:300;color:#e8d5b5;margin-bottom:16px}
+.cta-section p{color:rgba(226,232,240,.5);margin-bottom:40px;font-size:1rem}
+.cta-btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn-gold{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:10px;background:linear-gradient(135deg,#c9a96e,#a0824e);color:#fff;font-weight:700;font-size:.9rem;transition:all .3s;border:none;cursor:pointer}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(201,169,110,.35)}
+.btn-outline-gold{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:10px;background:transparent;color:#c9a96e;font-weight:600;font-size:.9rem;border:1px solid rgba(201,169,110,.4);transition:all .3s}
+.btn-outline-gold:hover{background:rgba(201,169,110,.1);transform:translateY(-2px)}
+
+/* FOOTER */
+footer{border-top:1px solid rgba(255,255,255,.06);padding:32px 24px;text-align:center;color:rgba(226,232,240,.3);font-size:.82rem}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__logo">Свадебные сайты</div>
+  <a href="index.html" class="nav__back">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M5 12l7-7M5 12l7 7"/></svg>
+    Вернуться
+  </a>
+</nav>
+
+<section class="hero">
+  <div class="hero__ring"></div>
+  <div class="hero__ring"></div>
+  <div>
+    <p class="hero__eyebrow">Муравьев Дмитрий · Свадебные сайты</p>
+    <h1 class="hero__title">Красивый сайт<em>для вашего дня</em></h1>
+    <p class="hero__sub">Сайт-приглашение для гостей, анкета подтверждения, таймер и всё что нужно — от 4 000 ₽</p>
+  </div>
+  <div class="hero__scroll">
+    <div class="hero__scroll-line"></div>
+    <span>Шаблоны</span>
+  </div>
+</section>
+
+<div class="section">
+  <p class="section__eyebrow">Готовые шаблоны</p>
+  <h2 class="section__title">Выберите стиль</h2>
+  <p class="section__sub">Три разных настроения — один особый день. Любой шаблон можно кастомизировать под вас.</p>
+
+  <div class="templates">
+
+    <!-- Template 1 — Classic -->
+    <div class="template-card t1">
+      <div class="template-card__preview">
+        <span class="preview__deco preview__deco--tl">✦</span>
+        <span class="preview__deco preview__deco--br">✦</span>
+        <div class="template-card__preview-inner">
+          <div class="preview__names">Александр &amp; Анна</div>
+          <div class="preview__date">14 · VI · 2025</div>
+          <div class="preview__divider"></div>
+          <div class="preview__venue">Усадьба «Архангельское» · Москва</div>
+        </div>
+      </div>
+      <div class="template-card__info">
+        <span class="template-card__tag">Классика</span>
+        <div class="template-card__name">Элегант</div>
+        <p class="template-card__desc">Кремовые тона, золото, тонкая типографика. Идеально для классических свадеб в усадьбах и ресторанах.</p>
+        <a href="wedding-classic.html" target="_blank" class="template-card__cta">Посмотреть шаблон →</a>
+      </div>
+    </div>
+
+    <!-- Template 2 — Dark -->
+    <div class="template-card t2">
+      <div class="template-card__preview">
+        <div class="stars" id="stars"></div>
+        <div class="template-card__preview-inner">
+          <div class="preview__names">Михаил &amp; Виктория</div>
+          <div class="preview__date">21 · IX · 2025</div>
+          <div class="preview__divider"></div>
+          <div class="preview__venue">The Ritz-Carlton · Санкт-Петербург</div>
+        </div>
+      </div>
+      <div class="template-card__info">
+        <span class="template-card__tag">Люкс</span>
+        <div class="template-card__name">Ноктюрн</div>
+        <p class="template-card__desc">Глубокий тёмный фон, золотые акценты, звёзды. Для роскошных вечерних свадеб с Premium-атмосферой.</p>
+        <a href="wedding-dark.html" target="_blank" class="template-card__cta">Посмотреть шаблон →</a>
+      </div>
+    </div>
+
+    <!-- Template 3 — Botanical -->
+    <div class="template-card t3">
+      <div class="template-card__preview">
+        <span class="leaf leaf--tl">🌿</span>
+        <span class="leaf leaf--br">🌿</span>
+        <span class="leaf leaf--tr">🌸</span>
+        <div class="template-card__preview-inner">
+          <div class="preview__names">Дмитрий &amp; Екатерина</div>
+          <div class="preview__date">7 · VIII · 2025</div>
+          <div class="preview__divider">❧</div>
+          <div class="preview__venue">Загородный клуб «Лесная» · Подмосковье</div>
+        </div>
+      </div>
+      <div class="template-card__info">
+        <span class="template-card__tag">Ботаника</span>
+        <div class="template-card__name">Сад</div>
+        <p class="template-card__desc">Шалфейные тона, ботанические мотивы, тёплая атмосфера. Для садовых и загородных свадеб.</p>
+        <a href="wedding-botanical.html" target="_blank" class="template-card__cta">Посмотреть шаблон →</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- What's included -->
+  <div class="includes">
+    <div class="includes__title">Что входит в каждый сайт</div>
+    <div class="includes__grid">
+      <div class="include-item"><span class="include-item__icon">⏳</span><div class="include-item__text"><strong>Таймер</strong><span>Обратный отсчёт до свадьбы</span></div></div>
+      <div class="include-item"><span class="include-item__icon">📍</span><div class="include-item__text"><strong>Место</strong><span>Адрес и карта проезда</span></div></div>
+      <div class="include-item"><span class="include-item__icon">📋</span><div class="include-item__text"><strong>Программа</strong><span>Расписание дня</span></div></div>
+      <div class="include-item"><span class="include-item__icon">✉️</span><div class="include-item__text"><strong>Анкета</strong><span>Подтверждение присутствия</span></div></div>
+      <div class="include-item"><span class="include-item__icon">👗</span><div class="include-item__text"><strong>Дресс-код</strong><span>Рекомендации для гостей</span></div></div>
+      <div class="include-item"><span class="include-item__icon">🏨</span><div class="include-item__text"><strong>Отель</strong><span>Информация для иногородних</span></div></div>
+      <div class="include-item"><span class="include-item__icon">📱</span><div class="include-item__text"><strong>Адаптив</strong><span>Идеально на телефоне</span></div></div>
+      <div class="include-item"><span class="include-item__icon">🔗</span><div class="include-item__text"><strong>Ссылка</strong><span>Красивый URL для гостей</span></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="cta-section">
+  <h2>Создадим ваш сайт</h2>
+  <p>Расскажите о вашей свадьбе — подберём стиль и всё настроим</p>
+  <div class="cta-btns">
+    <a href="https://t.me/zdowks" target="_blank" class="btn-gold">Написать в Telegram</a>
+    <a href="index.html#card-order" class="btn-outline-gold">Оставить заявку</a>
+  </div>
+</div>
+
+<footer>© 2025 Муравьев Дмитрий · Разработка свадебных сайтов</footer>
+
+<script>
+// Stars for dark template
+const starsEl = document.getElementById('stars');
+for(let i=0;i<30;i++){
+  const s=document.createElement('div');
+  s.className='star';
+  s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;--d:${2+Math.random()*4}s;animation-delay:${Math.random()*3}s`;
+  starsEl.appendChild(s);
+}
+</script>
+</body>
+</html>

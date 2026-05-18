@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Александр & Анна · 14 июня 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--cream:#faf6ef;--gold:#c9a96e;--dark-gold:#8b6440;--brown:#3d2b1f;--text:#5a4535;--light:#f0e9dc}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--text);font-family:'Lato',sans-serif;font-weight:300;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif}
+
+/* ORNAMENT */
+.orn{color:var(--gold);opacity:.6;font-size:1.2rem;letter-spacing:.3em;display:block;text-align:center}
+.line{width:100%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:20px 0;opacity:.5}
+.line--short{width:80px;margin:0 auto}
+.divider{text-align:center;padding:12px 0}
+.divider span{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--gold);opacity:.7}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,246,239,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,169,110,.2);padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+nav .logo{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:400;color:var(--brown);letter-spacing:.2em}
+nav ul{display:none;list-style:none;gap:32px}
+@media(min-width:768px){nav ul{display:flex}}
+nav ul a{font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:var(--text);text-decoration:none;transition:color .3s}
+nav ul a:hover{color:var(--gold)}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 80px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 120% 80% at 50% 30%,rgba(201,169,110,.08) 0%,transparent 70%)}
+.hero::after{content:'✦ ✦ ✦';position:absolute;bottom:40px;left:50%;transform:translateX(-50%);font-size:.7rem;letter-spacing:.5em;color:var(--gold);opacity:.5}
+
+.hero__corner{position:absolute;width:120px;height:120px;border:1px solid rgba(201,169,110,.3);opacity:.6}
+.hero__corner--tl{top:80px;left:30px;border-right:none;border-bottom:none}
+.hero__corner--tr{top:80px;right:30px;border-left:none;border-bottom:none}
+.hero__corner--bl{bottom:80px;left:30px;border-right:none;border-top:none}
+.hero__corner--br{bottom:80px;right:30px;border-left:none;border-top:none}
+
+.hero__eyebrow{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:32px;opacity:.8}
+.hero__names{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,10vw,7rem);font-weight:300;line-height:.95;color:var(--brown);margin-bottom:24px;letter-spacing:-.01em}
+.hero__names em{font-style:italic;display:block;font-size:.7em}
+.hero__amp{font-style:italic;color:var(--gold);font-size:.6em;display:block;margin:.1em 0}
+.hero__date{font-size:.9rem;letter-spacing:.35em;text-transform:uppercase;color:var(--dark-gold);margin:28px 0;font-weight:400}
+.hero__venue{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;color:var(--text);opacity:.7}
+.hero__scroll{position:absolute;bottom:60px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--gold);opacity:.5;font-size:.7rem;letter-spacing:.15em}
+.hero__scroll-line{width:1px;height:40px;background:linear-gradient(to bottom,var(--gold),transparent)}
+
+/* COUNTDOWN */
+.countdown{background:var(--light);padding:60px 24px;text-align:center;border-top:1px solid rgba(201,169,110,.15);border-bottom:1px solid rgba(201,169,110,.15)}
+.countdown__label{font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:32px;opacity:.8}
+.countdown__grid{display:flex;gap:32px;justify-content:center;flex-wrap:wrap}
+.countdown__item{min-width:80px}
+.countdown__num{font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,8vw,4.5rem);font-weight:300;color:var(--brown);line-height:1}
+.countdown__unit{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dark-gold);margin-top:4px;opacity:.7}
+
+/* SECTIONS */
+section{padding:80px 24px;max-width:760px;margin:0 auto;text-align:center}
+section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,5vw,2.8rem);font-weight:300;color:var(--brown);margin:20px 0 16px;letter-spacing:.02em}
+section h2 em{font-style:italic}
+section p{color:var(--text);line-height:1.85;font-size:.97rem;opacity:.85}
+
+/* STORY */
+.story{background:var(--cream)}
+.story__text{max-width:540px;margin:0 auto;font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;line-height:1.8;color:var(--brown);opacity:.8}
+
+/* VENUE */
+.venue{background:var(--light)}
+.venue section{padding:80px 24px}
+.venue-card{background:var(--cream);border:1px solid rgba(201,169,110,.2);border-radius:12px;padding:32px;text-align:center;margin:0 auto;max-width:480px}
+.venue-card h3{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:400;color:var(--brown);margin-bottom:12px}
+.venue-card p{font-size:.9rem;color:var(--text);opacity:.75;line-height:1.6;margin-bottom:20px}
+.venue-card a{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid rgba(201,169,110,.3);padding-bottom:2px;text-decoration:none;transition:border-color .3s}
+.venue-card a:hover{border-color:var(--gold)}
+
+/* SCHEDULE */
+.schedule-wrap{max-width:520px;margin:0 auto;text-align:left}
+.sched-item{display:flex;gap:24px;padding:20px 0;border-bottom:1px solid rgba(201,169,110,.12);align-items:flex-start}
+.sched-item:last-child{border-bottom:none}
+.sched-time{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--gold);min-width:70px;font-weight:400}
+.sched-icon{font-size:1.2rem;flex-shrink:0;margin-top:2px}
+.sched-info strong{display:block;font-size:.92rem;font-weight:700;color:var(--brown);margin-bottom:2px;letter-spacing:.03em}
+.sched-info span{font-size:.82rem;color:var(--text);opacity:.65;line-height:1.5}
+
+/* DRESS CODE */
+.dresscode{background:var(--light)}
+.dc-grid{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.dc-item{background:var(--cream);border:1px solid rgba(201,169,110,.2);border-radius:10px;padding:20px 28px;text-align:center;min-width:140px}
+.dc-swatch{width:44px;height:44px;border-radius:50%;margin:0 auto 12px;border:3px solid rgba(255,255,255,.8);box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.dc-item p{font-size:.8rem;color:var(--text);opacity:.7;letter-spacing:.05em}
+
+/* RSVP */
+.rsvp{background:var(--cream)}
+.form{background:var(--light);border:1px solid rgba(201,169,110,.2);border-radius:16px;padding:40px;max-width:500px;margin:32px auto 0;text-align:left}
+.form-group{margin-bottom:20px}
+.form-group label{display:block;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dark-gold);margin-bottom:8px;font-weight:400}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 16px;background:var(--cream);border:1px solid rgba(201,169,110,.3);border-radius:8px;color:var(--brown);font-family:'Lato',sans-serif;font-size:.93rem;outline:none;transition:border-color .3s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,169,110,.12)}
+.form-group input::placeholder,.form-group textarea::placeholder{color:rgba(90,69,53,.35)}
+.form-group select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238b6440' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:40px}
+.form-group select option{background:var(--cream)}
+.btn-gold{width:100%;padding:14px;background:linear-gradient(135deg,#c9a96e,#a0824e);color:#fff;border:none;border-radius:8px;font-family:'Lato',sans-serif;font-size:.88rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .3s;margin-top:8px}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,169,110,.4)}
+.form__status{display:none;text-align:center;padding:14px;border-radius:8px;font-size:.88rem;margin-top:12px}
+.form__status.ok{display:block;background:rgba(120,160,100,.1);border:1px solid rgba(120,160,100,.3);color:#4a7a40}
+.form__status.err{display:block;background:rgba(200,80,80,.08);border:1px solid rgba(200,80,80,.25);color:#904040}
+
+/* HOTEL */
+.hotel-grid{display:grid;gap:16px;margin-top:32px;max-width:500px;margin-left:auto;margin-right:auto}
+.hotel-card{background:var(--light);border:1px solid rgba(201,169,110,.2);border-radius:10px;padding:20px 24px;text-align:left}
+.hotel-card h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--brown);margin-bottom:4px}
+.hotel-card p{font-size:.82rem;color:var(--text);opacity:.65;line-height:1.5}
+
+/* FOOTER */
+footer{background:var(--brown);color:rgba(250,246,239,.5);text-align:center;padding:40px 24px;font-size:.8rem;letter-spacing:.08em;line-height:2}
+footer .footer-names{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:300;color:rgba(201,169,110,.8);display:block;margin-bottom:8px}
+
+/* SCROLL REVEAL */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.vis{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">А &amp; А</div>
+  <ul>
+    <li><a href="#story">История</a></li>
+    <li><a href="#venue">Место</a></li>
+    <li><a href="#schedule">Программа</a></li>
+    <li><a href="#rsvp">Анкета</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="hero">
+  <div class="hero__corner hero__corner--tl"></div>
+  <div class="hero__corner hero__corner--tr"></div>
+  <div class="hero__corner hero__corner--bl"></div>
+  <div class="hero__corner hero__corner--br"></div>
+  <p class="hero__eyebrow">мы выходим замуж</p>
+  <h1 class="hero__names">
+    Александр<span class="hero__amp">& </span><em>Анна</em>
+  </h1>
+  <div class="line line--short"></div>
+  <p class="hero__date">14 · Июня · 2025</p>
+  <p class="hero__venue">Усадьба «Архангельское» · Москва</p>
+  <div class="hero__scroll"><div class="hero__scroll-line"></div><span>пролистать</span></div>
+</div>
+
+<!-- COUNTDOWN -->
+<div class="countdown" id="countdown">
+  <p class="countdown__label">До нашей свадьбы осталось</p>
+  <div class="countdown__grid">
+    <div class="countdown__item"><div class="countdown__num" id="cd-d">00</div><div class="countdown__unit">дней</div></div>
+    <div class="countdown__item"><div class="countdown__num" id="cd-h">00</div><div class="countdown__unit">часов</div></div>
+    <div class="countdown__item"><div class="countdown__num" id="cd-m">00</div><div class="countdown__unit">минут</div></div>
+    <div class="countdown__item"><div class="countdown__num" id="cd-s">00</div><div class="countdown__unit">секунд</div></div>
+  </div>
+</div>
+
+<!-- STORY -->
+<div id="story">
+  <section>
+    <span class="orn">✦ ✦ ✦</span>
+    <h2><em>Наша история</em></h2>
+    <div class="line line--short"></div>
+    <p class="story__text">"Мы встретились случайно в маленьком кафе. Он опоздал на встречу, я потеряла телефон. Оказалось — оба искали одно и то же место. С того вечера мы больше не расставались."</p>
+  </section>
+</div>
+
+<!-- VENUE -->
+<div class="venue" id="venue">
+  <section>
+    <span class="orn">✦</span>
+    <h2>Место проведения</h2>
+    <div class="line line--short"></div>
+    <div class="venue-card reveal">
+      <h3>Усадьба «Архангельское»</h3>
+      <p>Красногорский район, Московская область<br>Посёлок Архангельское, 1</p>
+      <p style="margin-top:12px;font-size:.82rem;opacity:.6">Просим прибыть за 20 минут до начала церемонии.<br>Парковка бесплатная для гостей.</p>
+      <br>
+      <a href="https://maps.google.com" target="_blank">Открыть на карте ↗</a>
+    </div>
+  </section>
+</div>
+
+<!-- SCHEDULE -->
+<div id="schedule">
+  <section>
+    <span class="orn">✦</span>
+    <h2>Программа дня</h2>
+    <div class="line line--short"></div>
+    <div class="schedule-wrap reveal">
+      <div class="sched-item"><span class="sched-time">14:00</span><span class="sched-icon">🌸</span><div class="sched-info"><strong>Сбор гостей</strong><span>Встреча и приветственный коктейль в саду</span></div></div>
+      <div class="sched-item"><span class="sched-time">15:00</span><span class="sched-icon">💍</span><div class="sched-info"><strong>Церемония</strong><span>Выездная регистрация у Большого пруда</span></div></div>
+      <div class="sched-item"><span class="sched-time">16:00</span><span class="sched-icon">📸</span><div class="sched-info"><strong>Фотосессия</strong><span>В парке усадьбы</span></div></div>
+      <div class="sched-item"><span class="sched-time">17:00</span><span class="sched-icon">🥂</span><div class="sched-info"><strong>Банкет</strong><span>В Большом зале. Ужин, танцы, тосты</span></div></div>
+      <div class="sched-item"><span class="sched-time">23:00</span><span class="sched-icon">✨</span><div class="sched-info"><strong>Салют</strong><span>Финальный аккорд праздника</span></div></div>
+    </div>
+  </section>
+</div>
+
+<!-- DRESS CODE -->
+<div class="dresscode">
+  <section>
+    <span class="orn">✦</span>
+    <h2>Дресс-код</h2>
+    <div class="line line--short"></div>
+    <p>Мы будем рады, если ваши наряды выдержаны в нашей цветовой палитре</p>
+    <div class="dc-grid">
+      <div class="dc-item"><div class="dc-swatch" style="background:#e8d5b5"></div><p>Кремовый</p></div>
+      <div class="dc-item"><div class="dc-swatch" style="background:#c9a96e"></div><p>Золотой</p></div>
+      <div class="dc-item"><div class="dc-swatch" style="background:#8b6440"></div><p>Коньяк</p></div>
+      <div class="dc-item"><div class="dc-swatch" style="background:#3d2b1f"></div><p>Шоколад</p></div>
+    </div>
+    <p style="margin-top:24px;font-size:.82rem;opacity:.6">Просим не надевать белое и красное</p>
+  </section>
+</div>
+
+<!-- RSVP -->
+<div class="rsvp" id="rsvp">
+  <section>
+    <span class="orn">✦</span>
+    <h2>Подтверждение</h2>
+    <div class="line line--short"></div>
+    <p>Просим дать ответ до 1 мая 2025 года</p>
+    <form class="form reveal" id="rsvpForm">
+      <div class="form-group">
+        <label>Ваше имя *</label>
+        <input type="text" name="name" placeholder="Иванов Иван Иванович" required>
+      </div>
+      <div class="form-group">
+        <label>Телефон *</label>
+        <input type="tel" name="phone" placeholder="+7 (999) 000-00-00" required>
+      </div>
+      <div class="form-group">
+        <label>Присутствие</label>
+        <select name="attendance">
+          <option value="yes">Да, буду на свадьбе 🎉</option>
+          <option value="no">К сожалению, не смогу</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Количество гостей</label>
+        <select name="guests">
+          <option value="1">Только я</option>
+          <option value="2">Я + 1</option>
+          <option value="3">Нас трое</option>
+          <option value="4+">4 и более</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Пожелание блюда</label>
+        <select name="menu">
+          <option value="meat">Мясо</option>
+          <option value="fish">Рыба</option>
+          <option value="veg">Вегетарианское</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Особые пожелания</label>
+        <textarea name="notes" placeholder="Аллергия, особые потребности..." rows="3"></textarea>
+      </div>
+      <button type="submit" class="btn-gold">Отправить анкету</button>
+      <div class="form__status" id="rsvpStatus"></div>
+    </form>
+  </section>
+</div>
+
+<!-- HOTEL -->
+<div style="background:var(--light)">
+  <section>
+    <span class="orn">✦</span>
+    <h2>Гостям из других городов</h2>
+    <div class="line line--short"></div>
+    <p>Мы забронировали номера в ближайших отелях по специальным ценам</p>
+    <div class="hotel-grid">
+      <div class="hotel-card"><h4>Heliopark Arch</h4><p>5 минут от усадьбы · от 4 500 ₽/ночь<br>Назовите «Свадьба Александра и Анны»</p></div>
+      <div class="hotel-card"><h4>Krasnogorsk Resort</h4><p>10 минут на машине · от 3 200 ₽/ночь<br>Есть трансфер до усадьбы</p></div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <span class="footer-names">Александр & Анна</span>
+  14 июня 2025 · Усадьба «Архангельское» · Москва<br>
+  <span style="opacity:.4;font-size:.72rem">Сайт создан с любовью · muravyev-dev.vercel.app</span>
+</footer>
+
+<script>
+// Countdown
+function updateCD(){
+  const wedding=new Date('2025-06-14T15:00:00');
+  const now=new Date();
+  const diff=wedding-now;
+  if(diff<=0){document.getElementById('countdown').innerHTML='<p style="text-align:center;font-family:Cormorant Garamond,serif;font-size:2rem;color:var(--gold)">Сегодня!</p>';return;}
+  const d=Math.floor(diff/864e5);
+  const h=Math.floor((diff%864e5)/36e5);
+  const m=Math.floor((diff%36e5)/6e4);
+  const s=Math.floor((diff%6e4)/1e3);
+  document.getElementById('cd-d').textContent=String(d).padStart(2,'0');
+  document.getElementById('cd-h').textContent=String(h).padStart(2,'0');
+  document.getElementById('cd-m').textContent=String(m).padStart(2,'0');
+  document.getElementById('cd-s').textContent=String(s).padStart(2,'0');
+}
+updateCD(); setInterval(updateCD,1000);
+
+// Scroll reveal
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// RSVP Form
+document.getElementById('rsvpForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const fd=new FormData(e.target);
+  const btn=e.target.querySelector('button');
+  const st=document.getElementById('rsvpStatus');
+  btn.disabled=true; btn.textContent='Отправляю...';
+  const msg=`💍 Анкета гостя · Александр & Анна\n\n👤 ${fd.get('name')}\n📞 ${fd.get('phone')}\n✅ ${fd.get('attendance')==='yes'?'Придёт':'Не придёт'}\n👥 Гостей: ${fd.get('guests')}\n🍽 Меню: ${fd.get('menu')}\n💬 ${fd.get('notes')||'—'}`;
+  try{
+    const r=await fetch('https://api.telegram.org/bot8606334773:AAFDiAZAGnttJumQTpbhHifq6wmizYw7Ilo/sendMessage',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:'1047040952',text:msg})});
+    const j=await r.json();
+    if(j.ok){st.className='form__status ok';st.textContent='✓ Анкета отправлена! Спасибо, ждём вас!';e.target.reset();}
+    else throw new Error();
+  }catch{st.className='form__status err';st.textContent='Ошибка. Напишите нам напрямую.';}
+  btn.disabled=false; btn.textContent='Отправить анкету';
+});
+</script>
+</body>
+</html>
